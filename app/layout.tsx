@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'Pre-Handoff & Design Critique Checklist',
+  description: 'A practical interactive checklist for UX and product designers before design critique or developer handoff.',
   generator: 'v0.app',
   icons: {
     icon: [
